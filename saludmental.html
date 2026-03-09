@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+<title>Salud Mental</title>
+</head>
+<body>
+
+<nav class="navbar">
+<div class="burger"><span></span><span></span><span></span></div>
+<div class="logo">BIPER</div>
+</nav>
+
+<!-- CHECKBOX OCULTO -->
+<input type="checkbox" id="toggle">
+
+<!-- NAVBAR SUPERIOR -->
+<header class="navbar">
+    <label for="toggle" class="icono">&#9776;</label>
+    <div class="logo">BIPER</div>
+</header>
+<!-- MENÚ LATERAL -->
+<nav class="menu">
+  <a href="index.html">Inicio</a><br>
+  <font color="white"><h4>Funciones Principales:</h4></font><br>
+  <a href="cuida.html">Cuida de ti</a>
+  <a href="saludmental.html">Salud Mental</a><br>
+  <font color="white"><h4>Funciones Informativas:</h4></font><br>
+  <a href="productividad.html">Productividad</a>
+  <a href="habitos.html">Buenos hábitos</a>
+  <a href="entrenamiento.html">Entrenamiento</a>
+  <a href="alimentacion.html">Alimentación</a>
+  
+</nav>
+
+<!-- OVERLAY -->
+<label for="toggle" class="overlay"></label>
+
+<section class="section">
+<br><br><br><br>
+<h1>Test Salud Mental</h1>
+<hr>
+
+<br><br>
+<section class="saludmental-section">
+<div class="box">
+
+<h3>Cuestionario de Bienestar Mental</h3>
+<br>
+<p>Responde según cómo te has sentido en las últimas 2 semanas.</p>
+<br>
+<form id="quizMental">
+
+<div class="pregunta">
+<p>1. ¿Te has sentido triste o desanimado?</p>
+<select name="q1">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<div class="pregunta">
+<p>2. ¿Te cuesta concentrarte?</p>
+<select name="q2">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<div class="pregunta">
+<p>3. ¿Sientes estrés o presión constantemente?</p>
+<select name="q3">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<div class="pregunta">
+<p>4. ¿Tienes problemas para dormir?</p>
+<select name="q4">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<div class="pregunta">
+<p>5. ¿Te sientes sin energía durante el día?</p>
+<select name="q5">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<div class="pregunta">
+<p>6. ¿Te sientes ansioso o preocupado?</p>
+<select name="q6">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<div class="pregunta">
+<p>7. ¿Te irritas con facilidad?</p>
+<select name="q7">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<div class="pregunta">
+<p>8. ¿Sientes falta de motivación?</p>
+<select name="q8">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<div class="pregunta">
+<p>9. ¿Te cuesta disfrutar actividades que antes te gustaban?</p>
+<select name="q9">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<div class="pregunta">
+<p>10. ¿Te sientes abrumado por responsabilidades?</p>
+<select name="q10">
+<option value="0">Nunca</option>
+<option value="1">A veces</option>
+<option value="2">Frecuentemente</option>
+<option value="3">Casi siempre</option>
+</select>
+</div>
+
+<!-- duplicamos el mismo patrón hasta 20 -->
+
+<div class="pregunta"><p>11. ¿Te cuesta relajarte?</p><select name="q11"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+<div class="pregunta"><p>12. ¿Sientes preocupación constante?</p><select name="q12"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+<div class="pregunta"><p>13. ¿Tienes cambios de humor frecuentes?</p><select name="q13"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+<div class="pregunta"><p>14. ¿Te sientes solo o aislado?</p><select name="q14"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+<div class="pregunta"><p>15. ¿Te cuesta tomar decisiones?</p><select name="q15"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+<div class="pregunta"><p>16. ¿Te sientes agotado emocionalmente?</p><select name="q16"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+<div class="pregunta"><p>17. ¿Te cuesta mantener relaciones sociales?</p><select name="q17"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+<div class="pregunta"><p>18. ¿Sientes falta de propósito?</p><select name="q18"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+<div class="pregunta"><p>19. ¿Te sientes mentalmente agotado?</p><select name="q19"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+<div class="pregunta"><p>20. ¿Sientes que necesitas descansar mentalmente?</p><select name="q20"><option value="0">Nunca</option><option value="1">A veces</option><option value="2">Frecuentemente</option><option value="3">Casi siempre</option></select></div>
+
+</form>
+
+<button class="btn" onclick="evaluarSaludMental()">Ver resultado</button>
+
+<div id="resultadoMental" class="result"></div>
+
+</div>
+</section>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+<title>Cuida de ti</title>
+</head>
+<body>
+
+<nav class="navbar">
+<div class="burger"><span></span><span></span><span></span></div>
+<div class="logo">BIPER</div>
+</nav>
+
+<!-- CHECKBOX OCULTO -->
+<input type="checkbox" id="toggle">
+
+<!-- NAVBAR SUPERIOR -->
+<header class="navbar">
+    <label for="toggle" class="icono">&#9776;</label>
+    <div class="logo">BIPER</div>
+</header>
+<!-- MENÚ LATERAL -->
+<nav class="menu">
+  <a href="index.html">Inicio</a><br>
+  <font color="white"><h4>Funciones Principales:</h4></font><br>
+  <a href="cuida.html">Cuida de ti</a>
+  <a href="saludmental.html">Salud Mental</a><br>
+  <font color="white"><h4>Funciones Informativas:</h4></font><br>
+  <a href="productividad.html">Productividad</a>
+  <a href="habitos.html">Buenos hábitos</a>
+  <a href="entrenamiento.html">Entrenamiento</a>
+  <a href="alimentacion.html">Alimentación</a>
+  
+</nav>
+
+<!-- OVERLAY -->
+<label for="toggle" class="overlay"></label>
+
+<div class="sidebar">
+<a href="index.html">Inicio</a>
+</div>
+
+
+<br><br><br>
+<section class="section">
+  <h1>CUIDA DE TI</h1>
+<br>
+<hr>
+
+
+<div class="calculadoras-container">
+
+<!-- CALCULADORA DE AGUA -->
+<section class="agua-section">
+<div class="box">
+<b><center>Consumo de agua diaria</center></b>
+<input type="number" id="pesoAgua" placeholder="Peso en kg">
+<select id="actividadAgua">
+<option value="1">Sedentario</option>
+<option value="1.2">Actividad moderada</option>
+<option value="1.4">Deporte regular</option>
+<option value="1.6">Actividad intensa</option>
+</select>
+<button class="btn" onclick="calcularAgua()">Calcular agua</button>
+<div id="resultadoAgua" class="result"></div>
+</div>
+</section>
+
+<!-- CALCULADORA DE IMC -->
+<section class="imc-section">
+<div class="box">
+<b><center>Tu índice de masa corporal</center></b>
+<input type="number" id="peso" placeholder="Peso en kg">
+<input type="number" step="0.01" id="altura" placeholder="Altura en metros">
+<button class="btn" onclick="calcularIMC()">Calcular IMC</button>
+<div id="resultadoIMC" class="result"></div>
+</div>
+</section>
+
+<!-- CALCULADORA DE PROTEINAS -->
+<section class="proteina-section">
+<div class="box">
+<b><center>Consumo de proteína diaria</center></b>
+<input type="number" id="pesoProteina" placeholder="Peso en kg">
+<select id="actividad">
+<option value="0.8">Sedentario</option>
+<option value="1.2">Actividad moderada</option>
+<option value="1.6">Entrenamiento regular</option>
+<option value="2.0">Alta intensidad</option>
+</select>
+<button class="btn" onclick="calcularProteina()">Calcular proteína</button>
+<div id="resultadoProteina" class="result"></div>
+</div>
+</section>
+
+
+<!-- CALCULADORA DE CALORÍAS -->
+<section class="calorias-section">
+<div class="box">
+<b><center>Consumo de calorías diaria</center></b>
+<input type="number" id="pesoCalorias" placeholder="Peso en kg">
+<input type="number" id="edadCalorias" placeholder="Edad">
+<select id="actividadCalorias">
+<option value="1.2">Sedentario</option>
+<option value="1.4">Actividad moderada</option>
+<option value="1.6">Activo</option>
+<option value="1.8">Muy activo</option>
+</select>
+<button class="btn" onclick="calcularCalorias()">Calcular calorías</button>
+<div id="resultadoCalorias" class="result"></div>
+</div>
+</section>
+
+
+<!-- CALCULADORA DE SUEÑO -->
+<section class="sueno-section">
+<div class="box">
+<b><center>Cantidad de horas por dormir</center></b><br><br>
+Ingrese la hora en la que despierta:
+<input type="time" id="horaDespertar">
+<button class="btn" onclick="calcularSueno()">Calcular hora de dormir</button>
+<div id="resultadoSueno" class="result"></div>
+Mientras descanses más horas te sentirás mucho mejor
+</div>
+</section>
+
+
+<!-- CALCULADORA DE PESO IDEAL -->
+<section class="pesoideal-section">
+<div class="box">
+  <b><center>Revisa tu peso ideal</center></b><br><br>
+<input type="number" step="0.01" id="alturaIdeal" placeholder="Altura en metros">
+<button class="btn" onclick="calcularPesoIdeal()">Calcular peso ideal</button>
+<div id="resultadoPesoIdeal" class="result"></div>
+</div>
+</section>
+
+<!-- CALCULADORA DE EDAD BIOLÓGICA -->
+<section class="edadbio-section">
+<div class="box">
+<b><center>Revisa tu edad biológica(aproximada) con tu edad real</center></b><br><br>
+<input type="number" id="edadReal" placeholder="Edad">
+<input type="number" id="suenoBio" placeholder="Horas de sueño por noche">
+<input type="number" id="ejercicioBio" placeholder="Días de ejercicio por semana">
+<input type="number" id="aguaBio" placeholder="Litros de agua al día">
+<select id="estresBio">
+<option value="0">Estrés bajo</option>
+<option value="2">Estrés moderado</option>
+<option value="4">Estrés alto</option>
+</select>
+<button class="btn" onclick="calcularEdadBiologica()">Calcular edad biológica</button>
+<div id="resultadoEdadBio" class="result"></div>
+</div>
+</section>
+
+<br><br><br>
+
+</body>
+</html>

@@ -1,0 +1,395 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffffff, #dcdcdc, #8c8c8c);
+    background-attachment: fixed;
+}
+/* OCULTAR CHECKBOX */
+#toggle {
+    display: none;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    width: 100%;
+    height: 60px;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+/* LOGO CENTRADO */
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 2px;
+}
+
+/* ICONO HAMBURGUESA */
+.icono {
+    font-size: 28px;
+    cursor: pointer;
+    position: absolute;
+    left: 20px;
+    color: white;
+}
+
+/* MENÚ LATERAL */
+.menu {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100%;
+    background-color: #3b3636;
+    display: flex;
+    flex-direction: column;
+    padding-top: 80px;
+    transition: left 0.4s ease;
+    z-index: 1100;
+}
+
+/* ENLACES */
+.menu a {
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-bottom: 1px solid #3b3636;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    background-color: #2a2a2a;
+    padding-left: 35px;
+}
+
+/* OVERLAY OSCURO */
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+    z-index: 1000;
+}
+
+/* ACTIVAR MENÚ */
+#toggle:checked ~ .menu {
+    left: 0;
+}
+
+/* ACTIVAR OVERLAY */
+#toggle:checked ~ .overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* CONTENIDO */
+.contenido {
+    padding-top: 120px;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.contenido h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.contenido p {
+    opacity: 0.8;
+    font-size: 1.2rem;
+}
+
+
+.btn-primary
+{
+    background: black;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: background 0.3, transform 0.3;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary:hover
+{
+    background: #333;
+    transform: translateY(-3px);
+}
+
+/*seccion de tarjetas*/
+.cards-container
+{
+    padding: 4rem 0;
+    background: #f9f9f9;
+}
+.cards-container h2
+{
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+    color: black;
+}
+.cards
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+.card
+{
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+    color: black;
+}
+.card:hover
+{
+    transform: scale(1.05);
+}
+.card img
+{
+    width: 100%;
+    height: auto;
+}
+.card h3
+{
+    margin: 1rem 0;
+    font-size: 2.5rem;
+}
+.card p
+{
+    padding: 0 1rem 1rem;
+    font-size: 0.9rem;
+}
+.about-section
+{
+    padding: 1rem;
+    text-align: center;
+    background: white;
+    color: black;
+}
+        /* 📦 Sección fila */
+        .fila {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px;
+        }
+
+        /* 💎 Caja estilo glass */
+        .caja {
+            width: 80%;
+            padding: 25px;
+
+            background: rgba(0, 0, 0, 0.15);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+
+            color: rgb(29, 29, 29);
+            font-size: 18px;
+            font-weight: bold;
+
+            border-radius: 20px;
+            border: 1px solid rgba(0, 0, 0, 0.3);
+
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+            transition: all 0.3s ease;
+        }
+
+        .caja:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+        }
+
+        /* 🖼 Imagen */
+        .imagen {
+            width: 300px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .imagen:hover {
+            transform: scale(1.05);
+        }
+
+
+
+.box{
+background:white;
+max-width:350px;
+margin:auto;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.box input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+.btn{
+width:100%;
+padding:12px;
+border:none;
+background:#2c5364;
+color:white;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#1e3b4a;
+}
+
+.result{
+margin-top:20px;
+font-size:18px;
+font-weight:bold;
+padding:10px;
+border-radius:8px;
+}
+
+
+.box select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+
+/*Contenedor de las calculadoras*/
+.calculadoras-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+margin-top:40px;
+align-items:stretch;
+}
+
+.saludmental-section{
+width:100%;
+display:flex;
+justify-content:center;
+margin-top:40px;
+}
+
+.saludmental-section .box{
+max-width:1000px;
+width:100%;
+padding:30px;
+}
+.pregunta{
+margin-bottom:20px;
+}
+.pregunta select{
+width:100%;
+padding:10px;
+border-radius:6px;
+}
+.agua-section,
+.imc-section,
+.proteina-section,
+.calorias-section,
+.sueno-section,
+.pesoideal-section,
+.edadbio-section{
+flex:1 1 400px;
+max-width:400px;
+display:flex;
+}
+
+.box{
+width:100%;
+display:flex;
+flex-direction:column;
+justify-content:flex-start;
+min-height:320px;
+}
+
+.result-activo{
+background:#3498db;
+color:white;
+padding:10px;
+border-radius:8px;
+margin-top:10px;
+}
+
+.result-info{
+background:#3498db;
+color:white;
+padding:10px;
+border-radius:8px;
+margin-top:10px;
+}
+
+.result-error{
+background:#e74c3c;
+color:white;
+padding:10px;
+border-radius:8px;
+margin-top:10px;
+}
+
+.imagenI{
+    display: flex;
+    width: 600px;
+    height: 430px;
+    margin: auto;
+}
+.imagenI img{
+    width: 0px;
+    flex-grow: 1;
+    object-fit: cover;
+    opacity: .8;
+    transition: .5s ease;
+}
+.imagenI img:hover{
+    cursor: crosshair;
+    width: 300px;
+    opacity: 1;
+    filter: contrast(120%);
+}

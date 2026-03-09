@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIPER</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+<div class="burger"><span></span><span></span><span></span></div>
+<div class="logo">BIPER</div>
+</nav>
+
+<!-- CHECKBOX OCULTO -->
+<input type="checkbox" id="toggle">
+
+<!-- NAVBAR SUPERIOR -->
+<header class="navbar">
+    <label for="toggle" class="icono">&#9776;</label>
+    <div class="logo">BIPER</div>
+</header>
+
+<!-- MENÚ LATERAL -->
+<nav class="menu">
+  <a href="index.html">Inicio</a><br>
+  <font color="white"><h4>Funciones Principales:</h4></font><br>
+  <a href="cuida.html">Cuida de ti</a>
+  <a href="saludmental.html">Salud Mental</a><br>
+  <font color="white"><h4>Funciones Informativas:</h4></font><br>
+  <a href="productividad.html">Productividad</a>
+  <a href="habitos.html">Buenos hábitos</a>
+  <a href="entrenamiento.html">Entrenamiento</a>
+  <a href="alimentacion.html">Alimentación</a>
+  
+</nav>
+
+<!-- OVERLAY -->
+<label for="toggle" class="overlay"></label>
+
+<!-- CONTENIDO PRINCIPAL -->
+<section class="contenido">
+  <br><br>
+    <h1>Bienvenido a BIPER</h1>
+    <p>“BIPER: pequeñas decisiones, grandes cambios en tu bienestar personal.”</p>
+    <br><br><br>
+</section>
+
+<section class="imagenI">
+      <img src="productividad.jpeg" class="imagen">
+      <img src="buenoshabitos.jpeg" class="imagen">
+      <img src="cuida.jpeg" class="imagen">
+      <img src="smental.jpeg" class="imagen">
+      <img src="entrenamiento.jpeg" class="imagen">
+      <img src="alimentacion.jpeg" class="imagen">
+     </section>
+
+     <br><br>
+<section>
+  <center><a href="mas.html" class="btn-primary">Descubrir más</a></center>
+</section>
+<main>
+    <section>
+      <br>
+      <center>
+        <br><br>
+        <h2>Aprende e infórmate sobre:</h2>
+        <br>
+        <div class="cards">
+            <div class="card"> 
+                <h3>Ser Productivo</h3>
+                <p>Productividad - Buenos hábitos</p>
+            </div>
+            <div class="card">
+                <h3>Cuidado Físico</h3>
+                <p>Entrenamiento - Alimentación - Lesiones</p>
+            </div>
+            
+            <div class="card">
+                <h3>Salud Mental</h3>
+                <p>Cuida de ti - Salud Mental</p>
+            </div>
+        </div>
+      </center>
+    </section>
+
+
+    <!--Contenedor para mensajes Flash-->
+    <div id="flash-messeges" class="flash-messeges"></div>
+    <br><br>
+    <section id="acerca" class="about-section">
+        <h2>Acerca de nosotros</h2>
+        <p>Somos una página web dedicada a brindar información de las mejores soluciones de hábitos personales para ti</p>
+    </section>
+</main>
+</body>
+</html>
